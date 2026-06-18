@@ -1,0 +1,105 @@
+1. Phân tích & Thiết kế
+
+Input:
+
+User ID
+Product ID đang xem
+Lịch sử mua hàng của người dùng
+
+Output:
+
+Danh sách sản phẩm được gợi ý
+
+Luồng xử lý:
+
+User xem sản phẩm
+        │
+        ▼
+Lấy Product ID hiện tại
+        │
+        ▼
+Lấy lịch sử mua hàng của User
+        │
+        ▼
+Phân tích sản phẩm liên quan
+        │
+        ▼
+Xếp hạng mức độ phù hợp
+        │
+        ▼
+Trả về danh sách gợi ý
+2. Workflow Prompt
+
+Act as a Business Analyst và System Analyst.
+
+Từ yêu cầu: "Hệ thống tự động gợi ý các sản phẩm liên quan khi người dùng đang xem một sản phẩm, dựa trên lịch sử mua hàng."
+
+Hãy xây dựng tài liệu SRS hoàn chỉnh cho module AI Product Recommendation gồm:
+
+Use Case Description
+Use Case ID
+Actors
+Preconditions
+Main Flow
+Alternative Flow
+Postconditions
+Functional Requirements
+FR ID
+Description
+Input
+Output
+Business Rules
+Data Dictionary sơ bộ
+Field Name
+Data Type
+Description
+
+Trình bày theo định dạng Markdown chuyên nghiệp.
+
+3. Minh chứng thực tế (Text Log)
+
+Prompt:
+
+Act as a Business Analyst và System Analyst.
+
+Từ yêu cầu: "Hệ thống tự động gợi ý các sản phẩm liên quan khi người dùng đang xem một sản phẩm, dựa trên lịch sử mua hàng."
+
+Hãy xây dựng tài liệu SRS hoàn chỉnh cho module AI Product Recommendation.
+
+AI Response:
+
+Use Case: AI Product Recommendation
+
+Actor:
+- Customer
+
+Preconditions:
+- User đã đăng nhập.
+- Sản phẩm đang được xem tồn tại.
+
+Main Flow:
+1. User mở trang chi tiết sản phẩm.
+2. Hệ thống lấy lịch sử mua hàng.
+3. Hệ thống tìm sản phẩm liên quan.
+4. Hệ thống xếp hạng sản phẩm.
+5. Hiển thị danh sách gợi ý.
+
+Functional Requirements
+
+FR-01:
+Hệ thống phải lấy lịch sử mua hàng của người dùng.
+
+FR-02:
+Hệ thống phải xác định các sản phẩm liên quan.
+
+FR-03:
+Hệ thống phải trả về tối đa 10 sản phẩm gợi ý.
+
+Data Dictionary
+
+| Field | Type | Description |
+|--------|------|-------------|
+| userId | Long | Mã người dùng |
+| productId | Long | Mã sản phẩm |
+| purchaseHistory | List<Product> | Lịch sử mua hàng |
+| recommendedProducts | List<Product> | Danh sách gợi ý |
